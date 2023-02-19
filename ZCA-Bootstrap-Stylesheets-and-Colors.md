@@ -24,8 +24,6 @@ This section identifies the color constants added in _Bootstrap Template_ versio
 | `ZCA_HEADER_TABS_ACTIVE_COLOR`                    | Header Category Tabs Active Color                    | #ad0000             |
 | `ZCA_HEADER_TABS_ACTIVE_BORDER_COLOR`             | Header Category Tabs Active Border Color             | #ad0000             |
 | `ZCA_HEADER_EZPAGE_BACKGROUND_COLOR_HOVER`        | Header EZ-Page Bar Background Color on Hover         | #ffffff             |
-| `ZCA_SIDEBOX_GROUP_ITEM_ACTIVE_LINK_COLOR`        | Sidebox List Group Item Active Link Color            | #007faf             |
-| `ZCA_SIDEBOX_CATEGORY_PRODUCTS_COLOR`             | Sidebox Category Products Color                      | #ffffff             |
 | `ZCA_RATING_STAR_BACKGROUND_COLOR`                | Rating Star Background Color                         | #ffffff             |
 | `ZCA_RATING_STAR_COLOR`                           | Rating Star Color                                    | #efa31d<sup>1</sup> |
 | `ZCA_CHECKOUT_PROGRESS_BAR_COLOR`                 | 3-Page Checkout Progress Bar Background Color        | #008a13             |
