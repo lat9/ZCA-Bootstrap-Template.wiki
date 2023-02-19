@@ -18,6 +18,7 @@ This section identifies the color constants added in _Bootstrap Template_ versio
 
 | 'Key'                                             | Title                                                | Default             |
 | ------------------------------------------------- | ---------------------------------------------------- | ------------------- |
+| `ZCA_HEADER_TABS_BORDER_COLOR`                    | Header Category Tabs Border Color                    | #007faf             |
 | `ZCA_HEADER_TABS_BORDER_COLOR_HOVER`              | Header Category Tabs Border Color on Hover           | #007faf             |
 | `ZCA_HEADER_TABS_ACTIVE_BACKGROUND_COLOR`         | Header Category Tabs Active Background Color         | #ffffff             |
 | `ZCA_HEADER_TABS_ACTIVE_COLOR`                    | Header Category Tabs Active Color                    | #ad0000             |
