@@ -24,8 +24,8 @@ This section identifies the color constants added in _Bootstrap Template_ versio
 | `ZCA_HEADER_TABS_ACTIVE_COLOR`                    | Header Category Tabs Active Color                    | #ad0000             |
 | `ZCA_HEADER_TABS_ACTIVE_BORDER_COLOR`             | Header Category Tabs Active Border Color             | #ad0000             |
 | `ZCA_HEADER_EZPAGE_BACKGROUND_COLOR_HOVER`        | Header EZ-Page Bar Background Color on Hover         | #ffffff             |
-| `ZCA_RATING_STAR_BACKGROUND_COLOR`                | Rating Star Background Color                         | #ffffff             |
-| `ZCA_RATING_STAR_COLOR`                           | Rating Star Color                                    | #efa31d<sup>1</sup> |
+| `ZCA_BODY_RATING_STAR_BACKGROUND_COLOR`           | Body, _All_ Rating Stars Background Color              | #ffffff             |
+| `ZCA_BODY_RATING_STAR_COLOR`                      | Body, _All_ Rating Stars Color                         | #efa31d<sup>1</sup> |
 | `ZCA_CHECKOUT_PROGRESS_BAR_COLOR`                 | 3-Page Checkout Progress Bar Background Color        | #008a13             |
 | `ZCA_CHECKOUT_CONTINUE_BACKGROUND_COLOR`          | Checkout "Continue" Button Background Color          | #ffd814             |
 | `ZCA_CHECKOUT_CONTINUE_BACKGROUND_COLOR_HOVER`    | Checkout "Continue" Button Background Color on Hover | #f7ca00             |
