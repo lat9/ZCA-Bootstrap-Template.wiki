@@ -20,9 +20,12 @@ This section identifies the color constants added in _Bootstrap Template_ versio
 | ------------------------------------------------- | ---------------------------------------------------- | ------------------- |
 | `ZCA_HEADER_TABS_BORDER_COLOR`                    | Header Category Tabs Border Color                    | #007faf             |
 | `ZCA_HEADER_TABS_BORDER_COLOR_HOVER`              | Header Category Tabs Border Color on Hover           | #007faf             |
-| `ZCA_HEADER_TABS_ACTIVE_BACKGROUND_COLOR`         | Header Category Tabs Active Background Color         | #ffffff             |
-| `ZCA_HEADER_TABS_ACTIVE_COLOR`                    | Header Category Tabs Active Color                    | #ad0000             |
+| `ZCA_HEADER_TABS_ACTIVE_BACKGROUND_COLOR`         | Header Category Tabs Active Background Color         | #ad0000             |
+| `ZCA_HEADER_TABS_ACTIVE_BACKGROUND_COLOR_HOVER`         | Header Category Tabs Active Background Color on Hover         | #ffffff             |
+| `ZCA_HEADER_TABS_ACTIVE_COLOR`                    | Header Category Tabs Active Color                    | #ffffff             |
+| `ZCA_HEADER_TABS_ACTIVE_COLOR_HOVER`                    | Header Category Tabs Active Color on Hover                   | #ad0000|
 | `ZCA_HEADER_TABS_ACTIVE_BORDER_COLOR`             | Header Category Tabs Active Border Color             | #ad0000             |
+| `ZCA_HEADER_TABS_ACTIVE_BORDER_COLOR_HOVER`             | Header Category Tabs Active Border Color on Hover            | #ad0000             |
 | `ZCA_HEADER_EZPAGE_BACKGROUND_COLOR_HOVER`        | Header EZ-Page Bar Background Color on Hover         | #ffffff             |
 | `ZCA_BODY_RATING_STAR_BACKGROUND_COLOR`           | Body Rating Stars Background Color                   | #ffffff             |
 | `ZCA_BODY_RATING_STAR_COLOR`                      | Body Rating Stars Color                              | #efa31d<sup>1</sup> |
