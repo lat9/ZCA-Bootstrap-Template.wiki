@@ -42,6 +42,11 @@ This section identifies the color constants added in _Bootstrap Template_ versio
 | `ZCA_CAROUSEL_PREV_NEXT_COLOR`                    | Carousel "Prev/Next" Icons Color                     | #000000<sup>2</sup> |
 | `ZCA_CAROUSEL_PREV_NEXT_COLOR_HOVER`              | Carousel "Prev/Next" Icons Color on Hover            | #000000<sup>3</sup> |
 | `ZCA_CAROUSEL_BANNER_INDICATORS_BACKGROUND_COLOR` | Carousel Banners' Indicators Background Color        | #000000<sup>4</sup> |
+| `ZCA_PRIMARY_ADDRESS_ADDRESS_BACKGROUND_COLOR`    | Primary Address Address Book Background Color        | #28a745<sup>5</sup> |
+| `ZCA_PRIMARY_ADDRESS_ADDRESS_COLOR`               | Primary Address Address Book Color                   | #ffffff<sup>5</sup> |
+| `ZCA_PRIMARY_ADDRESS_CARD_HEADER_BACKGROUND_COLOR` | Primary Address Card Header Background Color        | #007bff<sup>6</sup> |
+| `ZCA_PRIMARY_ADDRESS_CARD_HEADER_COLOR` | Primary Address Card Header Color        | #ffffff<sup>6</sup> |
+| `ZCA_PRIMARY_ADDRESS_CARD_BORDER_COLOR` | Primary Address Card Border Color        | #007bff<sup>6</sup> |
 
 **Notes**:
 
@@ -49,3 +54,5 @@ This section identifies the color constants added in _Bootstrap Template_ versio
 2. Values are as present in pre-v3.5.2 `/css/stylesheet_colors.css`, applied to `a.carousel-control-prev` and `a.carousel-control-next`.
 3. Values are as present in pre-v3.5.2 `/css/stylesheet_colors.css`, applied to  `a.carousel-control-prev:hover` and `a.carousel-control-next:hover` .
 4. Values are as present in pre-v3.5.2 `/css/stylesheet_colors.css`, applied to `.banner-carousel .carousel-indicators li`.
+5. Values were previously provided via templates' `.bg-success` and `.text-white` inline styles; these have been removed in v3.5.2.
+6. Values were previously provided via templates' `.bg-primary`, `.text-white` and `.border-primary` inline styles; these have been removed in v3.5.2.
