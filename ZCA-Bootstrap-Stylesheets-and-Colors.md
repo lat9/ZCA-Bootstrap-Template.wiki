@@ -10,11 +10,13 @@ More color-constants are added in v3.5.2 of the template and, to avoid unwanted 
 
 To provide additional styling overrides, `/common/html_header.php` loads (if present) `/css/site_specific_styles.css` as the *very last* stylesheet link.
 
-## Color Constants Added (By Version)
+## Color Constant Updates
 
-This section identifies the color constants added in _Bootstrap Template_ versions starting with v3.5.2.
+This section identifies the color constants added or updated in _Bootstrap Template_ versions starting with v3.5.2.
 
-### Added in v3.5.2
+### v3.5.2 Updates
+
+#### Color Constants Added
 
 | 'Key'                                             | Title                                                | Default             |
 | ------------------------------------------------- | ---------------------------------------------------- | ------------------- |
@@ -59,3 +61,86 @@ This section identifies the color constants added in _Bootstrap Template_ versio
 4. Values are as present in pre-v3.5.2 `/css/stylesheet_colors.css`, applied to `.banner-carousel .carousel-indicators li`.
 5. Values were previously provided via templates' `.bg-success` and `.text-white` inline styles; these have been removed in v3.5.2.
 6. Values were previously provided via templates' `.bg-primary`, `.text-white` and `.border-primary` inline styles; these have been removed in v3.5.2.
+
+### v3.6.0 Updates
+
+#### Color Constants Added
+
+| 'Key'                                                        | Title                                                 | Default |
+| ------------------------------------------------------------ | ----------------------------------------------------- | ------- |
+| `ZCA_ALERT_INFO_COLOR`                                       | Alert Info Color                                      | #13525e |
+| `ZCA_ALERT_INFO_BACKGROUND_COLOR`                            | Alert Info Background Color                           | #d1ecf1 |
+| `ZCA_ALERT_INFO_BORDER_COLOR`                                | Alert Info Border Color                               | #bee5eb |
+| `ZCA_HEADER_NAVBAR_LINK_BACKGROUND_COLOR_HOVER`              | Header Nav Bar Link Background Color on Hover         | #333333 |
+| `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_TEXT_COLOR`<sup>1</sup>      | Header Nav Bar Extra Button Text Color                | #ffffff |
+| `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_TEXT_COLOR_HOVER`<sup>1</sup> | Header Nav Bar Extra Button Text Color on Hover       | #0056b3 |
+| `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_BACKGROUND_COLOR`<sup>1</sup> | Header Nav Bar Extra Button Background Color          | #13607c |
+| `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_BACKGROUND_COLOR_HOVER`<sup>1</sup> | Header Nav Bar Extra Button Background Color on Hover | #ffffff |
+| `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_BORDER_COLOR`<sup>1</sup>    | Header Nav Bar Extra Button Border Color              | #13607c |
+| `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_BORDER_COLOR_HOVER`<sup>1</sup> | Header Nav Bar Extra Button Border Color on Hover     | #a80000 |
+
+**Notes**:
+
+1. An example of an "extra" `navbar` button is the one associated with the `search_header.php` sidebox. 
+
+#### Color Defaults and/or Titles Changed
+
+Many of the color-constants' default values were changed to comply with the *Advanced Accessibility Standards* and some of the color-constants' titles and descriptions were changed.
+
+| 'Key'                                                     | Title                                                 | Old     | New     |
+| --------------------------------------------------------- | ----------------------------------------------------- | ------- | ------- |
+| `ZCA_BODY_BREADCRUMBS_LINK_COLOR`                         | Body Breadcrumbs Link Color                           | #115d79 | #0a3f52 |
+| `ZCA_BODY_PRODUCTS_SPECIAL_COLOR`                         | Body Products Special Price                           | #ad0000 | #a80000 |
+| `ZCA_BODY_PRODUCTS_DISCOUNT_COLOR`                        | Body Products Price Discount Price                    | #ad0000 | #a80000 |
+| `ZCA_BODY_PRODUCTS_SALE_COLOR`                            | Body Products Sale Price                              | #ad0000 | #a80000 |
+| `ZCA_BODY_PLACEHOLDER`                                    | Body Form Placeholder                                 | #ad0000 | #a80000 |
+| `ZCA_BODY_RATING_STAR_BACKGROUND_COLOR`                   | Body Rating Stars Background Color                    | #ffffff | #322424 |
+| `ZCA_BUTTON_COLOR`<sup>1</sup>                            | Button *Background* Color                             | #007faf | #13607c |
+| `ZCA_BUTTON_COLOR_HOVER`<sup>1</sup>                      | Button *Background* Color on Hover                    | &mdash; | &mdash; |
+| `ZCA_BUTTON_BORDER_COLOR`                                 | Button Border Color                                   | #007faf | #13607c |
+| `ZCA_BUTTON_BORDER_COLOR_HOVER`                           | Button Border Color on Hover                          | #ad0000 | #a80000 |
+| `ZCA_BUTTON_PAGEINATION_ACTIVE_COLOR`                     | Pagination Active Button Color                        | #007faf | #13607c |
+| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR`<sup>1</sup>         | Header Nav Bar *Toggler* Text Color                   | &mdash; | &mdash; |
+| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR_HOVER`<sup>1</sup>   | Header Nav Bar *Toggler* Text Color on Hover          | &mdash; | &mdash; |
+| `ZCA_HEADER_NAVBAR_BUTTON_COLOR`<sup>1</sup>              | Header Nav Bar *Toggler Background* Color             | &mdash; | &mdash; |
+| `ZCA_HEADER_NAVBAR_BUTTON_COLOR_HOVER`<sup>1</sup>        | Header Nav Bar *Toggler Background* Color on Hover    | &mdash; | &mdash; |
+| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR`<sup>1</sup>       | Header Nav Bar *Toggler* Border Color                 | &mdash; | &mdash; |
+| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR_HOVER`<sup>1</sup> | Header Nav Bar *Toggler* Border Color on Hover        | &mdash; | &mdash; |
+| `ZCA_HEADER_TABS_COLOR`                                   | Header Category Tabs *Background* Color               | #007faf | #13607c |
+| `ZCA_HEADER_TABS_TEXT_COLOR_HOVER`                        | Header Category Tabs Text Color on Hover              | #007faf | #13607c |
+| `ZCA_HEADER_TABS_BORDER_COLOR`                            | Header Category Tabs Border Color                     | #007faf | #13607c |
+| `ZCA_HEADER_TABS_BORDER_COLOR_HOVER`                      | Header Category Tabs Border Color on Hover            | #007faf | #13607c |
+| `ZCA_HEADER_TABS_ACTIVE_BACKGROUND_COLOR`                 | Header Category Tabs Active Background Color          | #ad0000 | #a80000 |
+| `ZCA_HEADER_TABS_ACTIVE_BACKGROUND_COLOR`                 | Header Category Tabs Active Background Color on Hover | #ad0000 | #a80000 |
+| `ZCA_HEADER_TABS_ACTIVE_BORDER_COLOR`                     | Header Category Tabs Active Border Color              | #ad0000 | #a80000 |
+| `ZCA_HEADER_TABS_ACTIVE_BORDER_COLOR_HOVER`               | Header Category Tabs Active Border Color on Hover     | #ad0000 | #a80000 |
+| `ZCA_SIDEBOX_COUNTS_BACKGROUND_COLOR`                     | Sidebox Category Counts Background Color              | #007faf | #13607c |
+| `ZCA_ADD_TO_CART_BACKGROUND_COLOR`                        | Add-to-Cart Card Background Color                     | #008a13 | #036811 |
+| `ZCA_ADD_TO_CART_BORDER_COLOR`                            | Add-to-Cart Card Border Color                         | #008a13 | #036811 |
+| `ZCA_BUTTON_IN_CART_BACKGROUND_COLOR`                     | Add-to-Cart Button Background Color                   | #008a13 | #036811 |
+| `ZCA_BUTTON_ADD_SELECTED_BACKGROUND_COLOR`                | Add-Selected Button Background Color                  | #008a13 | #036811 |
+| `ZCA_CHECKOUT_PROGRESS_BAR_BACKGROUND_COLOR`              | Checkout 3-Page Progress Bar Background Color         | #008a13 | #036811 |
+| `ZCA_PRIMARY_ADDRESS_ADDRESS_BACKGROUND_COLOR`            | Primary Address Address Book Background Color         | #008a13 | #036811 |
+| `ZCA_PRIMARY_ADDRESS_CARD_BORDER_COLOR`                   | Primary Address Card Border Color                     | #007faf | #13607c |
+
+Notes:
+
+1. These color constants' titles and descriptions were changed.  They've been provided *aliases*, see below, in the storefront's `stylesheet_zca_colors.php`.
+
+#### Storefront Aliases Added
+
+v3.6.0 of the Bootstrap Template's color-constant handling introduced the concept of a color-constant *alias*.  The *alias* versions of the database constants provide a bit more definition to the color-constants' usage.  Those *aliases* are provided by the storefront's `stylesheet_zca_colors.php`.
+
+| Database 'Key'                                | Alias 'Key'                                        | Title                                            |
+| --------------------------------------------- | -------------------------------------------------- | ------------------------------------------------ |
+| `ZCA_BUTTON_COLOR`                            | `ZCA_BUTTON_BACKGROUND_COLOR`                      | Button *Background* Color                        |
+| `ZCA_BUTTON_COLOR_HOVER`                      | `ZCA_BUTTON_BACKGROUND_COLOR_HOVER`                | Button *Background* Color on Hover               |
+| `ZCA_HEADER_TABS_COLOR`                       | `ZCA_HEADER_TABS_BACKGROUND_COLOR`                 | Header Category Tabs Background Color            |
+| `ZCA_HEADER_TABS_COLOR_HOVER`                 | `ZCA_HEADER_TABS_BACKGROUND_COLOR_HOVER`           | Header Category Tabs Background Color on Hover   |
+| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR`         | `ZCA_HEADER_NAVBAR_TOGGLER_COLOR`                  | Header Nav Bar Toggler Text Color                |
+| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR_HOVER`   | `ZCA_HEADER_NAVBAR_TOGGLER_COLOR_HOVER`            | Header Nav Bar Toggler Text Color on Hover       |
+| `ZCA_HEADER_NAVBAR_BUTTON_COLOR`              | `ZCA_HEADER_NAVBAR_TOGGLER_BACKGROUND_COLOR`       | Header Nav Bar Toggler Background Color          |
+| `ZCA_HEADER_NAVBAR_BUTTON_COLOR_HOVER`        | `ZCA_HEADER_NAVBAR_TOGGLER_BACKGROUND_COLOR_HOVER` | Header Nav Bar Toggler Background Color on Hover |
+| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR`       | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR`           | Header Nav Bar Toggler Border Color              |
+| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR_HOVER` | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR_HOVER`     | Header Nav Bar Toggler Border Color on Hover     |
+
