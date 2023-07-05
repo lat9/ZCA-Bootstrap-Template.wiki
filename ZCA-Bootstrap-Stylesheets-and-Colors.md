@@ -133,14 +133,14 @@ v3.6.0 of the Bootstrap Template's color-constant handling introduced the concep
 
 | Database 'Key'                                | Alias 'Key'                                        | Title                                            |
 | --------------------------------------------- | -------------------------------------------------- | ------------------------------------------------ |
-| `ZCA_BUTTON_COLOR`                            | `ZCA_BUTTON_BACKGROUND_COLOR`                      | Button *Background* Color                        |
-| `ZCA_BUTTON_COLOR_HOVER`                      | `ZCA_BUTTON_BACKGROUND_COLOR_HOVER`                | Button *Background* Color on Hover               |
-| `ZCA_HEADER_TABS_COLOR`                       | `ZCA_HEADER_TABS_BACKGROUND_COLOR`                 | Header Category Tabs Background Color            |
-| `ZCA_HEADER_TABS_COLOR_HOVER`                 | `ZCA_HEADER_TABS_BACKGROUND_COLOR_HOVER`           | Header Category Tabs Background Color on Hover   |
-| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR`         | `ZCA_HEADER_NAVBAR_TOGGLER_COLOR`                  | Header Nav Bar Toggler Text Color                |
-| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR_HOVER`   | `ZCA_HEADER_NAVBAR_TOGGLER_COLOR_HOVER`            | Header Nav Bar Toggler Text Color on Hover       |
-| `ZCA_HEADER_NAVBAR_BUTTON_COLOR`              | `ZCA_HEADER_NAVBAR_TOGGLER_BACKGROUND_COLOR`       | Header Nav Bar Toggler Background Color          |
-| `ZCA_HEADER_NAVBAR_BUTTON_COLOR_HOVER`        | `ZCA_HEADER_NAVBAR_TOGGLER_BACKGROUND_COLOR_HOVER` | Header Nav Bar Toggler Background Color on Hover |
-| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR`       | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR`           | Header Nav Bar Toggler Border Color              |
-| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR_HOVER` | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR_HOVER`     | Header Nav Bar Toggler Border Color on Hover     |
+| `ZCA_BUTTON_COLOR`    | `ZCA_BUTTON_BACKGROUND_COLOR`  | Button *Background* Color |
+| `ZCA_BUTTON_COLOR_HOVER`  | `ZCA_BUTTON_BACKGROUND_COLOR_HOVER` | Button *Background* Color on Hover |
+| `ZCA_HEADER_TABS_COLOR`   | `ZCA_HEADER_TABS_BACKGROUND_COLOR` | Header Category Tabs Background Color |
+| `ZCA_HEADER_TABS_COLOR_HOVER` | `ZCA_HEADER_TABS_BACKGROUND_COLOR_HOVER` | Header Category Tabs Background Color on Hover   |
+| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR` | `ZCA_HEADER_NAVBAR_TOGGLER_COLOR`  | Header Nav Bar Toggler Text Color |
+| `ZCA_HEADER_NAVBAR_BUTTON_TEXT_COLOR_HOVER`   | `ZCA_HEADER_NAVBAR_TOGGLER_COLOR_HOVER` | Header Nav Bar Toggler Text Color on Hover |
+| `ZCA_HEADER_NAVBAR_BUTTON_COLOR`   | `ZCA_HEADER_NAVBAR_TOGGLER_BACKGROUND_COLOR` | Header Nav Bar Toggler Background Color |
+| `ZCA_HEADER_NAVBAR_BUTTON_COLOR_HOVER` | `ZCA_HEADER_NAVBAR_TOGGLER_BACKGROUND_COLOR_HOVER` | Header Nav Bar Toggler Background Color on Hover |
+| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR` | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR` | Header Nav Bar Toggler Border Color |
+| `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR_HOVER` | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR_HOVER` | Header Nav Bar Toggler Border Color on Hover     |
 
