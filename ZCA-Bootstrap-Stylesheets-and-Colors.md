@@ -78,6 +78,9 @@ This section identifies the color constants added or updated in _Bootstrap Templ
 | `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_BACKGROUND_COLOR_HOVER`<sup>1</sup> | Header Nav Bar Extra Button Background Color on Hover | #ffffff |
 | `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_BORDER_COLOR`<sup>1</sup>    | Header Nav Bar Extra Button Border Color              | #13607c |
 | `ZCA_HEADER_NAVBAR_EXTRA_BUTTON_BORDER_COLOR_HOVER`<sup>1</sup> | Header Nav Bar Extra Button Border Color on Hover     | #a80000 |
+| `ZCA_SOLD_OUT_BACKGROUND_COLOR` | "Sold Out" Button Background Color | #a80000 |
+| `ZCA_SOLD_OUT_COLOR` | "Sold Out" Button Text Color | #ffffff |
+| `ZCA_SOLD_OUT_BORDER_COLOR` | "Sold Out Button Border Color | #a80000 |
 
 **Notes**:
 
