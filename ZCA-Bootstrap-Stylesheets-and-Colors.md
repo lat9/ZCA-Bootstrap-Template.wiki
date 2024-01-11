@@ -147,3 +147,13 @@ v3.6.0 of the Bootstrap Template's color-constant handling introduced the concep
 | `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR` | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR` | Header Nav Bar Toggler Border Color |
 | `ZCA_HEADER_NAVBAR_BUTTON_BORDER_COLOR_HOVER` | `ZCA_HEADER_NAVBAR_TOGGLER_BORDER_COLOR_HOVER` | Header Nav Bar Toggler Border Color on Hover     |
 
+### v3.6.2 Updates
+
+#### Color Defaults Changed
+
+Some of the color-constants' default values were changed to comply with the *Advanced Accessibility Standards*.
+
+| 'Key'                                                     | Title                                                 | Old     | New     |
+| --------------------------------------------------------- | ----------------------------------------------------- | ------- | ------- |
+| `ZCA_BODY_RATING_STAR_BACKGROUND_COLOR`                   | Body Rating Stars Background Color                    | #322424 | #ffffff |
+| `ZCA_BODY_RATING_STAR_COLOR`                              | Body Rating Stars Color                             | #efa31d | #987000|
