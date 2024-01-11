@@ -25,6 +25,9 @@ if ($this_is_home_page) {
     
 ```
 
+## One-Page Checkout: Order Total, jQuery Selector Value
+If you are using the template with _**One-Page Checkout**_, you'll need to change the _**Configuration :: One-Page Checkout Settings :: Order Total, jQuery Selection**_ setting to `#ottotal .ot-text`.
+
 ## Troubleshooting
 
 ### Configuration :: Product Listing :: Columns per row, display anomalies
