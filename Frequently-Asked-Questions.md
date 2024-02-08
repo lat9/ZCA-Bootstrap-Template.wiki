@@ -32,7 +32,7 @@ If you are using the template with _**One-Page Checkout**_, you'll need to chang
 
 ### Configuration :: Product Listing :: Columns per row, display anomalies
 
-The Bootstrap template supports two values for the configuration setting `Product Listing :: Columns per row`:
+The Bootstrap template supports three values for the configuration setting `Product Listing :: Columns per row`:
 
 | Value | How it works                                                 |
 | :---: | ------------------------------------------------------------ |
@@ -61,7 +61,7 @@ The `product_listing.php` module uses the *Center Column Width* to determine the
             ];
 ```
 
-and can be customized, starting with v3.2.0 of the template, on a shop-by-shop basis by providing an override of the `$grid_classes_matrix` array, preferably in a .php file present in `/includes/extra_datafiles` .
+and can be customized, starting with v3.2.0 of the template, on a shop-by-shop basis by providing an override of the `$grid_classes_matrix` array, preferably in a .php file present in `/includes/extra_datafiles`.   Note that the override can be placed in the same file as the `$grid_category_classes_matrix` which defines the layout-override for the category listings' pages.
 
 #### Display Examples
 
@@ -78,3 +78,51 @@ Here's how the display looks using the demo products with various settings, usin
 3. **Columns per row = 3**
 
 ![columns_per_row_3](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/28d91940-319d-470e-b9c9-039fe2345eb4)
+
+### Configuration :: Maximum Values :: Categories To List Per Row, display anomalies
+
+The Bootstrap template, starting with v3.6.3, supports three values for the configuration setting `Maximum Values :: Categories To List Per Row`:
+
+| Value | How it works                                                 |
+| :---: | ------------------------------------------------------------ |
+|   0, 1   | Uses the Bootstrap CSS rules to format columns in a `fluid` manner.  These are now the recommended settings for the Bootstrap template. |
+|  2+   | Forces the specified number of columns by calculating a *fixed* percentage for **all** viewport widths.  This cannot take into account all the other styling associated with the categories' display and is not recommended. |
+
+#### Controlling the Fluid Listing Layout
+
+The template's `/includes/modules/bootstrap/category_row.php` makes use of the Bootstrap-4 [Grid System](https://www.w3schools.com/bootstrap4/bootstrap_grid_basic.asp) to provide the `fluid` layout based on the screen (i.e. viewport) width and the currently configured *Center Column Width*.  The *Center Column Width* is determined using the template's *Responsive [Left|Center|Right] Column Width* settings. For template versions prior to v3.2.0, these settings are found in `Configuration :: Layout Settings`; starting with v3.2.0, the settings are now in `Configuration :: Bootstrap Template Settings`.
+
+![Column Width Settings](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/9a66b370-b30c-4fa4-bb85-cae9c5cd8865)
+
+A page's *Center Column Width* is calculated by subtracting the sum of the left-column width and right-column width from `12` (the maximum number of bootstrap columns).  That calculation, provided by the template's `tpl_main_page.php`, takes into effect any page-specific side-box disables (`$flag_disable_left` and `$flag_disable_right`).
+
+The `category_row.php` module uses the *Center Column Width* to determine the bootstrap classes to apply to each category 'card' using a lookup array.  For v3.6.3, the default lookup array is
+
+```php
+            // this array is intentionally in reverse order, with largest index first
+            $grid_category_classes_matrix = [
+                '12' => 'row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-6',
+                '10' => 'row-cols-1 row-cols-md-2 row-cols-lg-4 row-cols-xl-5',
+                '9' => 'row-cols-1 row-cols-md-3 row-cols-lg-4 row-cols-xl-5',
+                '8' => 'row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4',
+                '6' => 'row-cols-1 row-cols-md-2 row-cols-lg-2 row-cols-xl-3',
+            ];
+```
+
+and can be customized, starting with v3.6.3 of the template, on a shop-by-shop basis by providing an override of the `$grid_category_classes_matrix` array, preferably in a .php file present in `/includes/extra_datafiles`.  Note that the override can be placed in the same file as the `$grid_classes_matrix` which defines the layout-override for the product listings' pages.
+
+#### Display Examples
+
+Here's how the display looks using the demo products with various settings, using a `Responsive Center Box Width` of 6:
+
+1. **Categories To List Per Row = 0 or 1**
+
+| Full-screen Width | Small-screen Width |
+| ----- | ----- |
+| ![image](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/6d77fcb0-c054-4df0-a2a7-cddea9c7c875) | ![image](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/364a0106-2ef9-4c20-8f7d-d935163bfb8d)  |
+
+2. **Categories To List Per Row = 3**
+
+| Full-screen Width | Small-screen Width |
+| ----- | ----- |
+| ![image](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/c0ec5167-b425-46fb-9575-0c644732ca59) | ![image](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/7cc26b6c-8041-4bfc-af1b-8e45cccf7569) |
