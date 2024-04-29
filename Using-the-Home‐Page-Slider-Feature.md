@@ -16,7 +16,7 @@ You'll use the Zen Cart admin's ***Banner Manager*** to configure the home-page 
 | Field Name        | Description                                                  |
 | ----------------- | ------------------------------------------------------------ |
 | Banner Status     | A banner must be 'Active' for it to be displayed in the slider. |
-| Banner New Window | This setting is ignored.  Slider images are never displayed in a new window. |
+| Banner New Window | If a `Banner URL` is specified, this setting controls whether/not that URL opens in a new browser window upon banner-image click. |
 | Banner on SSL     | This setting is ignored.  Slider images are always displayed using the `HTTPS_SERVER` setting as a link's base. |
 | Banner Title      | Provides the `alt=` attribute for the displayed slider-image. |
 | Banner URL        | If this setting is not an empty string, it's presumed to be an absolute/relative link ... the `zen_href_link` function is **not** used.  If your store uses a URL rewriter, e.g. Ceon URI Mapping or USU, you'll set this value to the rewritten version of the in-store link. |
