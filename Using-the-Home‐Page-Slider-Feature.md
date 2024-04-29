@@ -19,7 +19,7 @@ You'll use the Zen Cart admin's ***Banner Manager*** to configure the home-page 
 | Banner New Window | This setting is ignored.  Slider images are never displayed in a new window. |
 | Banner on SSL     | This setting is ignored.  Slider images are always displayed using the `HTTPS_SERVER` setting as a link's base. |
 | Banner Title      | Provides the `alt=` attribute for the displayed slider-image. |
-| Banner URL        | If this setting is not an empty string, it's presumed to be a relative link for the store, e.g. `index.php?main_page=index`.  To generate the link, the storefront processing appends this value to `HTTPS_SERVER . DIR_WS_CATALOG` ... the `zen_href_link` function is **not** used.  If your store uses a URL rewriter, e.g. Ceon URI Mapping or USU, you'll set this value to the rewritten version of the in-store link. |
+| Banner URL        | If this setting is not an empty string, it's presumed to be an absolute/relative link ... the `zen_href_link` function is **not** used.  If your store uses a URL rewriter, e.g. Ceon URI Mapping or USU, you'll set this value to the rewritten version of the in-store link. |
 | Banner Group      | Must be the name defined in the `Home Slider: "Banner Manager" Group` setting described above. |
 | Image             | Must be provided for proper storefront display.              |
 | HTML Text         | This setting is ignored.  The home-page slider supports images only. |
