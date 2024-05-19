@@ -38,7 +38,7 @@ The Bootstrap template supports three values for the configuration setting `Prod
 | :---: | ------------------------------------------------------------ |
 |   0   | Uses the Bootstrap CSS rules to format columns in a `fluid` manner.  This is the recommended setting for the Bootstrap template. |
 |   1   | Displays the products' listing in a row-based manner         |
-|  2+   | Forces the specified number of columns by calculating a *fixed* percentage for **all** viewport widths.  This cannot take into account all the other styling associated with the listings and is not recommended. |
+|  2+   | Template versions _prior to_ v3.7.0 force the specified number of columns by calculating a *fixed* percentage for **all** viewport widths.  This cannot take into account all the other styling associated with the listings and is not recommended. v3.7.0 and later correct this by including the specified columns/row on all but "small" viewports (they always display a single column/row). |
 
 #### Controlling the Fluid Listing Layout
 
@@ -75,7 +75,7 @@ Here's how the display looks using the demo products with various settings, usin
 
 ![columns_per_row_1](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/f3b438d4-d82b-4a56-a3ab-9ad670d7771d)
 
-3. **Columns per row = 3**
+3. **Columns per row = 3**, template versions _prior to_ v3.7.0. The display looks like the **Columns per row = 0** screenshot for v3.7.0 and later of the template.
 
 ![columns_per_row_3](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/28d91940-319d-470e-b9c9-039fe2345eb4)
 
@@ -86,7 +86,7 @@ The Bootstrap template, starting with v3.6.3, supports three values for the conf
 | Value | How it works                                                 |
 | :---: | ------------------------------------------------------------ |
 |   0, 1   | Uses the Bootstrap CSS rules to format columns in a `fluid` manner.  These are now the recommended settings for the Bootstrap template. |
-|  2+   | Forces the specified number of columns by calculating a *fixed* percentage for **all** viewport widths.  This cannot take into account all the other styling associated with the categories' display and is not recommended. |
+|  2+   | Template versions _prior to_ v3.7.0 force the specified number of columns by calculating a *fixed* percentage for **all** viewport widths.  This cannot take into account all the other styling associated with the categories' display and is not recommended. v3.7.0 and later correct this by including the specified columns/row on all but "small" viewports (they always display a single column/row). |
 
 #### Controlling the Fluid Listing Layout
 
@@ -122,6 +122,8 @@ Here's how the display looks using the demo products with various settings, usin
 | ![image](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/6d77fcb0-c054-4df0-a2a7-cddea9c7c875) | ![image](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/364a0106-2ef9-4c20-8f7d-d935163bfb8d)  |
 
 2. **Categories To List Per Row = 3**
+
+**Note**: Starting with v3.7.0 of the template, the "small screen" display is similar to the screenshot above.
 
 | Full-screen Width | Small-screen Width |
 | ----- | ----- |
