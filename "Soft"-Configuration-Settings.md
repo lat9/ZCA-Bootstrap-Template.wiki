@@ -8,4 +8,5 @@ The settings available in that file are:
 | `$zca_include_zero_product_categories` | If your site has _**Configuration :: My Store :: Show Category Counts**_ set to 'true', this boolean flag indicates whether (`true`, the default) of not (`false`) categories with no products are to be included in sub-categories' listings and in the "Categories" sidebox. |
 | `$zca_no_preloading` | This boolean flag controls the preloading of the template's "core" CSS and JS files. Set the value to `false` (the default) to perform the preloading or `true` to disable the preloading. |
 | `$zca_show_contact_us_instead_of_continue` | This boolean flag controls the `checkout_shipping` page's behavior when there are no shipping methods available to ship the customer's order. Set its value to `false` (the default) to display a "Continue" button, which results in the `checkout_shipping` page's re-display if clicked.  Set the value to `true` to have that page display a "Contact Us" button/link instead. |
+| `$zca_load_fa_brands` | The Font Awesome 6 Brand icons are not loaded by default; they may be loaded by setting this flag to `true`.|
 
