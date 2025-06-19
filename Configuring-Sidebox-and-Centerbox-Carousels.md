@@ -37,7 +37,7 @@ As an example, the configuration `3,2;fade` in the screenshot above indicates
 1. 3 products are included in the carousel on "large" screens (**3**,2;fade)
 ![image-20240519142626690](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/bc1ca84b-cb0f-424a-87ff-245bdf427f6c)
 
-2. 2 products are included in the carousel on "medium" screens (3**,2**;fade)
+2. 2 products are included in the carousel on "medium" screens (3,**2**;fade)
 ![image-20240519142755718](https://github.com/lat9/ZCA-Bootstrap-Template/assets/2685585/3201d2bf-453a-4fcf-9048-7d8ed682447e)
 
 3. The carousel 'fades' in its transition since (`;fade`) is added to the end.
