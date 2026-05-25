@@ -1,16 +1,42 @@
-The database constants that define the base colorings used by the _Bootstrap Template_ are updateable by the admin's `Tools :: ZCA Bootstrap Colors` tool.  Those constants are used by the template's `/css/stylesheet_bootstrap_colors.php` to provide inline styles based on the site's chosen color scheme.
+Database constants that define the base colorings used by the _Bootstrap Template_ are updateable by the admin's `Tools :: ZCA Bootstrap Colors` tool. Versions of the *Bootstrap Template* v3.8.0 and later copy these colorings to CSS variables while previous versions make use of the database constants themselves, as described in the following sections.
 
-More color-constants are added in v3.5.2 of the template and, to avoid unwanted colors creeping onto a site's storefront during a template-upgrade, additional support is added in the admin tool and the storefront processing.  Starting with v3.5.2 of the template:
+When an upgrade is applied to the *Bootstrap Template*,
+
+1. All _existing_ color-constant values are unchanged.
+2. All _new_ color-constant values are initialized to `not-set`.  This value, valid *only* for any color-constant added on or after v3.5.2, lets the storefront CSS color handling deal with these newly-added colors.
+
+To enable additional styling overrides, `/common/html_header_css_loader.php` (`/common/html_header.php` for older versions of the template) loads (if present) `/css/site_specific_styles.php` as the *very last* stylesheet link.
+
+## Color Constant Usage
+
+Version 3.8.0 and later of the *Bootstrap Template* provides some differences in the template's color handling than previous versions.
+
+| Feature                                  | v3.8.0+                                                      | Previous Versions                                            |
+| ---------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Color editing via the admin tool.        | All colors can be edited and saved in a single action.       | Each color is individually changed.                          |
+| Admin handling of `not-set` colors.      | Once a `not-set` color is assigned a valid color, it cannot be reset to `not-set`. | `not-set` colors can be changed to a valid color and then returned to `not-set`. |
+| Storefront handling of `not-set` colors. | Any color that is `not-set` is set to `inherit` its color in CSS standard cascading. | A color that is `not-set` is not included in the styling for the site. |
+| Storefront use of the color definitions. | Colors are assigned to CSS variables and then used in a browser-cacheable `.css` file. | Colors are assigned to specific CSS selectors via an inline `<style>`. |
+
+ ### v3.8.0 and Later
+
+The color constants are used by the template's storefront `/css/bootstrap_color_vars.php`, which converts each of the color constants into a CSS variable.  That file is loaded prior to any other of the files in the `/css` directory so that the CSS variables are available to all other stylesheets. Colors are further applied via the browser-cacheable `/css/stylesheet_bootstrap_colors.css` file and `/css/stylesheet_bootstrap_colors.php` is deprecated (a template upgrade will overwrite that with an empty file).
+
+#### CSS Variable Naming
+
+`/css/bootstrap_color_vars.php` sets each of the color variables based on the color's lowercased `configuration_key`. For example, 'ZCA_BODY_BACKGROUND_COLOR' becomes `--zca_body_background_color`.
+
+### Versions Prior to v3.0.0
+
+The color constants are used by the template's storefront `/css/stylesheet_bootstrap_colors.php` to provide inline styles based on the site's chosen color scheme.
+
+More color-constants were added in v3.5.2 of the template and, to avoid unwanted colors creeping onto a site's storefront during a template-upgrade, additional support is added in the admin tool and the storefront processing.  Starting with v3.5.2 of the template:
 
 1. The file `/css/stylesheet_colors.css` is no longer provided in the template's base distribution.  Each of the color-styles provided by previous template distributions are now available as database constants and are, thus, overridden by the inline styles set by the storefront `stylesheet_bootstrap_colors.php` processing.
-2. On the template's _upgrade_:
-   1. All _existing_ color-constant values are unchanged.
-   2. All _new_ color-constant values are initially set to `not-set`.  This value, valid *only* for any color-constant added on or after v3.5.2, lets `stylesheet_bootstrap_colors.php` know not to apply this coloring, since its default might not be compatible with the site's chosen color scheme.
+2. Any color constant whose value is `not-set` is not applied by the `stylesheet_bootstrap_colors.php`, since its default might not be compatible with the site's chosen color scheme.
 3. `Tools :: ZCA Bootstrap Colors` displays additional columns for each color-constant, indicating its 'default-value' and whether the `not-set` value can be used for the constant.  If the `not-set` value is used for a color-constant that indicates non-support, _invalid CSS_ will be generated by the storefront's `stylesheet_bootstrap_colors.php`'s processing!
 
-To provide additional styling overrides, `/common/html_header.php` loads (if present) `/css/site_specific_styles.php` as the *very last* stylesheet link.
-
-## Color Constant Updates
+## Color Constant Updates by Version
 
 This section identifies the color constants added or updated in _Bootstrap Template_ versions starting with v3.5.2.
 
